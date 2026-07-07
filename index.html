@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Math Tuition Singapore | Pri 4 to JC 2 | Free Formula Cheat Sheets</title>
+<meta name="description" content="Small group and 1-to-1 math tuition for Primary 4 to JC 2 students in Singapore. Free PSLE, O Level and A Level formula cheat sheets aligned to the 2026 and 2027 MOE syllabus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700;900&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#FBFBF8;
+  --ink:#14213D;
+  --blue:#2447C7;
+  --red:#C0392B;
+  --grid:#E5E9F0;
+  --muted:#5B6478;
+  --psle:#1E7A5A;
+  --olevel:#2447C7;
+  --alevel:#5B2AB5;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Atkinson Hyperlegible',sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size:28px 28px;
+  line-height:1.6;
+}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.mono{font-family:'IBM Plex Mono',monospace}
+
+/* ---------- header ---------- */
+header{
+  background:var(--paper);
+  border-bottom:2px solid var(--ink);
+  position:sticky;top:0;z-index:10;
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{font-family:'Bitter',serif;font-weight:900;font-size:1.25rem;letter-spacing:-0.01em;text-decoration:none;color:var(--ink)}
+.brand span{color:var(--blue)}
+nav.links{display:flex;gap:22px}
+nav.links a{color:var(--ink);text-decoration:none;font-weight:700;font-size:0.95rem;border-bottom:2px solid transparent}
+nav.links a:hover, nav.links a:focus-visible{border-bottom-color:var(--red)}
+@media(max-width:640px){nav.links{display:none}}
+
+/* ---------- hero: exam pad ---------- */
+.hero{padding:72px 0 56px;position:relative}
+.pad{
+  background:#fff;
+  border:1.5px solid var(--ink);
+  box-shadow:8px 8px 0 rgba(20,33,61,0.12);
+  padding:56px 56px 48px 84px;
+  position:relative;
+  overflow:hidden;
+}
+.pad::before{ /* red margin rule of an exam pad */
+  content:"";position:absolute;top:0;bottom:0;left:56px;width:2px;background:var(--red);opacity:0.75;
+}
+.pad::after{ /* ruled lines */
+  content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(transparent,transparent 35px,var(--grid) 35px,var(--grid) 36px);
+  pointer-events:none;
+}
+.pad > *{position:relative;z-index:1}
+.eyebrow{font-family:'IBM Plex Mono',monospace;font-size:0.8rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+h1{font-family:'Bitter',serif;font-weight:900;font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;letter-spacing:-0.02em;margin-bottom:18px}
+h1 .underline{border-bottom:5px solid var(--red);padding-bottom:2px}
+.hero p.lede{font-size:1.15rem;max-width:56ch;color:var(--muted);margin-bottom:28px}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 26px;border:2px solid var(--ink);font-size:1rem}
+.btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn.primary:hover{background:#1a37a3}
+.btn.ghost{background:#fff;color:var(--ink)}
+.btn.ghost:hover{background:var(--paper)}
+@media(max-width:640px){.pad{padding:40px 24px 36px 44px}.pad::before{left:28px}}
+
+/* ---------- level strip ---------- */
+.levels{padding:40px 0 8px}
+.level-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:2px;background:var(--ink);border:2px solid var(--ink)}
+.level-strip div{background:#fff;padding:16px 18px;text-align:center}
+.level-strip .tick{font-family:'IBM Plex Mono',monospace;font-weight:600;font-size:0.75rem;color:var(--muted);display:block;letter-spacing:0.1em;text-transform:uppercase}
+.level-strip strong{font-family:'Bitter',serif;font-size:1.05rem}
+
+/* ---------- sections ---------- */
+section{padding:56px 0}
+h2{font-family:'Bitter',serif;font-weight:900;font-size:clamp(1.5rem,3vw,2.1rem);letter-spacing:-0.01em;margin-bottom:8px}
+.section-note{color:var(--muted);max-width:64ch;margin-bottom:32px}
+
+/* ---------- cheat sheet cards ---------- */
+.sheets{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.sheet-card{
+  background:#fff;border:1.5px solid var(--ink);
+  box-shadow:6px 6px 0 rgba(20,33,61,0.10);
+  padding:0;display:flex;flex-direction:column;text-decoration:none;color:var(--ink);
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.sheet-card:hover, .sheet-card:focus-visible{transform:translate(-2px,-2px);box-shadow:9px 9px 0 rgba(20,33,61,0.14)}
+.sheet-top{padding:22px 24px;border-bottom:1.5px solid var(--ink)}
+.code-chip{font-family:'IBM Plex Mono',monospace;font-size:0.72rem;font-weight:600;letter-spacing:0.08em;padding:4px 9px;border:1.5px solid currentColor;display:inline-block;margin-bottom:12px}
+.sheet-card h3{font-family:'Bitter',serif;font-weight:900;font-size:1.35rem;line-height:1.2}
+.sheet-body{padding:20px 24px;flex:1}
+.sheet-body ul{list-style:none}
+.sheet-body li{padding:5px 0 5px 22px;position:relative;font-size:0.95rem}
+.sheet-body li::before{content:"✓";position:absolute;left:0;font-weight:700}
+.sheet-foot{padding:16px 24px;border-top:1.5px dashed var(--grid);font-weight:700;font-size:0.95rem}
+.c-psle{color:var(--psle)} .c-o{color:var(--olevel)} .c-a{color:var(--alevel)}
+.sheet-card.psle .sheet-top{background:rgba(30,122,90,0.06)} .sheet-card.psle li::before{color:var(--psle)}
+.sheet-card.olv .sheet-top{background:rgba(36,71,199,0.06)} .sheet-card.olv li::before{color:var(--olevel)}
+.sheet-card.alv .sheet-top{background:rgba(91,42,181,0.06)} .sheet-card.alv li::before{color:var(--alevel)}
+
+/* ---------- how it works ---------- */
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+.how-item{background:#fff;border:1.5px solid var(--ink);padding:24px}
+.how-item .mark{font-family:'IBM Plex Mono',monospace;color:var(--red);font-weight:600;font-size:0.8rem;letter-spacing:0.1em;display:block;margin-bottom:10px}
+.how-item h3{font-family:'Bitter',serif;font-size:1.1rem;margin-bottom:8px}
+.how-item p{font-size:0.95rem;color:var(--muted)}
+
+/* ---------- syllabus note ---------- */
+.syllabus-note{background:#fff;border:1.5px solid var(--ink);border-left:6px solid var(--blue);padding:24px 28px;font-size:0.98rem}
+.syllabus-note strong{font-family:'Bitter',serif}
+
+/* ---------- contact ---------- */
+.contact-box{background:var(--ink);color:#fff;padding:48px;text-align:center}
+.contact-box h2{color:#fff}
+.contact-box p{color:#C7CEDD;max-width:52ch;margin:0 auto 26px}
+.contact-box .btn.primary{border-color:#fff;background:#fff;color:var(--ink)}
+.contact-box .btn.primary:hover{background:#e8ebf2}
+.contact-box .btn.ghost{background:transparent;color:#fff;border-color:#fff}
+.contact-box .btn.ghost:hover{background:rgba(255,255,255,0.1)}
+
+footer{padding:32px 0;text-align:center;color:var(--muted);font-size:0.85rem}
+footer a{color:var(--muted)}
+
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  .sheet-card{transition:none}
+}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html">BrightMinds <span>Math</span></a>
+    <nav class="links" aria-label="Main">
+      <a href="#sheets">Cheat Sheets</a>
+      <a href="#how">How I Teach</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<div class="wrap hero">
+  <div class="pad">
+    <p class="eyebrow">Math Tuition · Singapore · Pri 4 to JC 2</p>
+    <h1>Show your working.<br>Score the <span class="underline">method marks</span>.</h1>
+    <p class="lede">Structured math tuition for Primary 4 to JC 2 students, fully aligned to the current MOE and SEAB syllabus for the 2026 and 2027 exam cohorts. Small groups and 1-to-1, online or in person.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="#contact">Enquire about lessons</a>
+      <a class="btn ghost" href="#sheets">Get the free cheat sheets</a>
+    </div>
+  </div>
+</div>
+
+<div class="wrap levels">
+  <div class="level-strip" role="list">
+    <div role="listitem"><span class="tick">Primary</span><strong>Pri 4 to Pri 6</strong></div>
+    <div role="listitem"><span class="tick">PSLE</span><strong>Standard Math</strong></div>
+    <div role="listitem"><span class="tick">Secondary</span><strong>Sec 1 to Sec 4</strong></div>
+    <div role="listitem"><span class="tick">O Level / SEC</span><strong>E Math &amp; A Math</strong></div>
+    <div role="listitem"><span class="tick">JC</span><strong>H2 Math 9758</strong></div>
+  </div>
+</div>
+
+<section id="sheets" class="wrap">
+  <h2>Free formula cheat sheets</h2>
+  <p class="section-note">One page per level, checked against the latest SEAB syllabus documents for the 2026 and 2027 exams. Each formula is tagged so your child knows what is printed in the exam paper and what must be memorised. Open a sheet and print it, they are formatted for A4.</p>
+
+  <div class="sheets">
+    <a class="sheet-card psle" href="psle-cheatsheet.html">
+      <div class="sheet-top">
+        <span class="code-chip c-psle">PSLE · MOE PRIMARY SYLLABUS</span>
+        <h3>PSLE Math Formula Sheet</h3>
+      </div>
+      <div class="sheet-body">
+        <ul>
+          <li>Fractions, ratio, percentage, rate and speed</li>
+          <li>Area, perimeter, circles, volume</li>
+          <li>Angles, triangles and quadrilaterals</li>
+          <li>Average, pie charts, simple algebra</li>
+          <li>Unit conversion tables</li>
+        </ul>
+      </div>
+      <div class="sheet-foot c-psle">Open the PSLE sheet →</div>
+    </a>
+
+    <a class="sheet-card olv" href="olevel-cheatsheet.html">
+      <div class="sheet-top">
+        <span class="code-chip c-o">O LEVEL · 4052 / 4049 · SEC K310 / K341</span>
+        <h3>O Level Math Formula Sheet</h3>
+      </div>
+      <div class="sheet-body">
+        <ul>
+          <li>E Math: mensuration, trigonometry, statistics</li>
+          <li>A Math: identities, logarithms, calculus</li>
+          <li>Circle properties and coordinate geometry</li>
+          <li>Tagged: Given in exam vs Memorise</li>
+          <li>Valid for 2026 O Level and 2027 SEC</li>
+        </ul>
+      </div>
+      <div class="sheet-foot c-o">Open the O Level sheet →</div>
+    </a>
+
+    <a class="sheet-card alv" href="alevel-cheatsheet.html">
+      <div class="sheet-top">
+        <span class="code-chip c-a">A LEVEL · H2 MATH 9758 · MF27</span>
+        <h3>A Level H2 Math Formula Sheet</h3>
+      </div>
+      <div class="sheet-body">
+        <ul>
+          <li>Sequences, vectors, complex numbers</li>
+          <li>Full calculus toolkit with MF27 flags</li>
+          <li>Probability, distributions, hypothesis testing</li>
+          <li>What is in MF27 vs what to memorise</li>
+          <li>Topics removed from the current syllabus</li>
+        </ul>
+      </div>
+      <div class="sheet-foot c-a">Open the A Level sheet →</div>
+    </a>
+  </div>
+</section>
+
+<section id="how" class="wrap">
+  <h2>How I teach</h2>
+  <p class="section-note">Exam marks in Singapore math are won on method, presentation and time management, not just the final answer. Lessons are built around how SEAB actually awards marks.</p>
+  <div class="how">
+    <div class="how-item">
+      <span class="mark">STEP 01</span>
+      <h3>Diagnose, don't drill blindly</h3>
+      <p>We start with a short diagnostic using recent school papers to find the exact topics and question types costing your child marks.</p>
+    </div>
+    <div class="how-item">
+      <span class="mark">STEP 02</span>
+      <h3>Concept before formula</h3>
+      <p>Current MOE syllabuses reward application in unfamiliar, real world contexts. We build understanding first so formulas stop being magic.</p>
+    </div>
+    <div class="how-item">
+      <span class="mark">STEP 03</span>
+      <h3>Working that earns marks</h3>
+      <p>Students learn to present solutions the way markers expect: clear steps, correct units, 3 significant figures, and no skipped working.</p>
+    </div>
+    <div class="how-item">
+      <span class="mark">STEP 04</span>
+      <h3>Timed exam practice</h3>
+      <p>Regular timed practice with past year and prelim papers, reviewed question by question, so exam day feels familiar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <div class="syllabus-note">
+    <strong>A note on the 2026 and 2027 syllabus.</strong> The 2026 O Level cohort is the final batch under syllabuses 4052 (E Math) and 4049 (A Math). From 2027, students sit the Singapore-Cambridge Secondary Education Certificate (SEC) under codes K310 and K341, with the same core content. At JC level, H2 Mathematics (9758) applies for both 2026 and 2027, with the MF27 formula list provided in the exam. My materials and these cheat sheets track the current SEAB syllabus documents for both years.
+  </div>
+</section>
+
+<section id="contact" class="wrap">
+  <div class="contact-box">
+    <h2>Book a trial lesson</h2>
+    <p>Tell me your child's level, school and the topics giving them trouble. I will reply with available slots and a suggested plan.</p>
+    <div class="cta-row" style="justify-content:center">
+      <a class="btn primary" href="https://wa.me/6500000000">WhatsApp me</a>
+      <a class="btn ghost" href="mailto:hello@example.com">Email me</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="wrap">
+  <p>© 2026 BrightMinds Math · Math tuition for Pri 4 to JC 2 in Singapore.<br>
+  Cheat sheets referenced against SEAB syllabus documents for 2026 and 2027. Always check the official SEAB website for the latest updates.</p>
+</footer>
+
+</body>
+</html>
